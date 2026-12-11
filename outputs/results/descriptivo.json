@@ -1,0 +1,82 @@
+{
+  "n_total": 25792,
+  "n_puntuados": 19592,
+  "media": 6.46933952633728,
+  "mediana": 6.44,
+  "desv_est": 0.8573577472960713,
+  "cv": 13.25263179967118,
+  "sesgo": 0.0033534473995591786,
+  "curtosis": 0.10208197981388818,
+  "min": 1.89,
+  "max": 9.24,
+  "q1": 5.86,
+  "q3": 7.08,
+  "iqr": 1.2199999999999998,
+  "normalidad_dagostino_p": 0.01973369943801198,
+  "normalidad_shapiro_p": 6.299970972543889e-07,
+  "top10_usuarios_share": 83.59758985079525,
+  "n_generos": 78,
+  "n_estudios": 1399,
+  "top_genero": "Comedy",
+  "top_genero_n": 7412,
+  "mejor_genero": "Award Winning",
+  "mejor_genero_media": 7.512,
+  "mejor_estudio": "Kyoto Animation",
+  "mejor_estudio_media": 7.3577,
+  "formato_top_media": "TV",
+  "formato_top_valor": 6.882285662167093,
+  "anio_pico": 2024,
+  "anio_pico_media": 6.781,
+  "top_titulos": [
+    {
+      "título": "Sousou no Frieren",
+      "puntuación": 9.24,
+      "usuarios": 1549532.0,
+      "episodios": 28.0,
+      "formato": "TV",
+      "año": 2023,
+      "género principal": "Adventure",
+      "estudio principal": "Madhouse"
+    },
+    {
+      "título": "Fullmetal Alchemist: Brotherhood",
+      "puntuación": 9.11,
+      "usuarios": 3759675.0,
+      "episodios": 64.0,
+      "formato": "TV",
+      "año": 2009,
+      "género principal": "Action",
+      "estudio principal": "Bones"
+    },
+    {
+      "título": "Steins;Gate",
+      "puntuación": 9.07,
+      "usuarios": 2869854.0,
+      "episodios": 24.0,
+      "formato": "TV",
+      "año": 2011,
+      "género principal": "Adult Cast",
+      "estudio principal": "White Fox"
+    },
+    {
+      "título": "Shingeki no Kyojin Season 3 Part 2",
+      "puntuación": 9.06,
+      "usuarios": 2661891.0,
+      "episodios": 10.0,
+      "formato": "TV",
+      "año": 2019,
+      "género principal": "Action",
+      "estudio principal": "Wit Studio"
+    },
+    {
+      "título": "Gintama°",
+      "puntuación": 9.05,
+      "usuarios": 702776.0,
+      "episodios": 51.0,
+      "formato": "TV",
+      "año": 2015,
+      "género principal": "Action",
+      "estudio principal": "Bandai Namco Pictures"
+    }
+  ]
+}

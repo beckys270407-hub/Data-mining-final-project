@@ -1,0 +1,19 @@
+﻿variable,importancia,sd
+Usuarios (log),1.00609,0.04301
+Año (centrado),0.19378,0.01012
+Duración (min),0.10749,0.00558
+Episodios (log),0.09678,0.00424
+formato,0.08405,0.00261
+Tasa de puntuación,0.06111,0.00277
+clasificacion,0.02709,0.00259
+Género: Shounen,0.00976,0.00089
+Género: Hentai,0.00971,0.00095
+Género: Music,0.00892,0.00162
+Género: Historical,0.00778,0.00111
+Género: Action,0.00766,0.00098
+N.º de géneros,0.00551,0.00127
+Género: Sci Fi,0.00537,0.0006
+Género: Fantasy,0.00534,0.0011
+Género: Comedy,0.00434,0.00093
+Género: Drama,0.00354,0.00117
+Género: Romance,0.00354,0.00054

@@ -1,0 +1,21 @@
+﻿antecedente,consecuente,support,confidence,lift
+Team Sports,Sports,0.0142,1.0,29.2769
+Sports,Team Sports,0.0142,0.4147,29.2769
+Psychological,Suspense,0.0127,0.6005,27.9611
+Suspense,Psychological,0.0127,0.5905,27.9611
+Detective,Mystery,0.0122,1.0,20.6734
+Harem,Ecchi,0.0114,0.4568,11.0426
+Mythology,Supernatural,0.0172,0.672,9.5165
+Martial Arts,Historical,0.0165,0.4985,7.6457
+Space,Mecha,0.0117,0.4161,7.4925
+Military,Mecha,0.0126,0.3761,6.7738
+Horror,Supernatural,0.0117,0.4588,6.4966
+Space,Sci-Fi,0.0261,0.9307,6.4565
+Harem,Romance,0.016,0.644,6.038
+Adult Cast,Seinen,0.0124,0.3248,5.5922
+Sci-Fi,Mecha,0.0446,0.3093,5.5705
+Mecha,Sci-Fi,0.0446,0.8029,5.5705
+Idols (Female),Music,0.0162,0.8729,4.8513
+Urban Fantasy,Fantasy,0.0107,1.0,4.8134
+Shoujo,Romance,0.0131,0.502,4.7061
+Martial Arts,Action,0.033,1.0,4.6809

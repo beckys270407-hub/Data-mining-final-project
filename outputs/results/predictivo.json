@@ -1,0 +1,613 @@
+{
+  "regresion": {
+    "mejor_modelo": "HistGradientBoosting",
+    "mejor_R2": 0.71305,
+    "mejor_RMSE": 0.45875,
+    "mejor_MAE": 0.33842,
+    "mejor_R2_ajustado": 0.70911,
+    "mejor_cv_R2": 0.72368,
+    "mejor_cv_R2_sd": 0.01348,
+    "mejor_cv_RMSE": 0.45058,
+    "ols": {
+      "R2": 0.5599140239367237,
+      "R2_ajustado": 0.5538792097759595,
+      "R2_train": 0.5882821323355454,
+      "R2_ajustado_train": 0.5868850488483686,
+      "RMSE": 0.5681129152596818,
+      "MAE": 0.4281573732414368,
+      "F": 421.07872416722216,
+      "F_p": 0.0,
+      "gl_modelo": 53,
+      "gl_resid": 15619,
+      "n": 15673,
+      "breusch_pagan_p": 1.2823580182911656e-89,
+      "durbin_watson": 1.9930206338258933,
+      "jarque_bera_p": 0.0,
+      "shapiro_p": 6.800329533476178e-28,
+      "condicion": 119.32077173851677,
+      "resid_std": 0.5502826660141414
+    },
+    "n_train": 15673,
+    "n_test": 3919,
+    "n_features": 41,
+    "top_genres": [
+      "Comedy",
+      "Action",
+      "Fantasy",
+      "Music",
+      "Adventure",
+      "Sci-Fi",
+      "Drama",
+      "Shounen",
+      "School",
+      "Romance",
+      "Kids",
+      "Hentai",
+      "Supernatural",
+      "Historical",
+      "Seinen"
+    ],
+    "top_studios": [
+      "Toei Animation",
+      "Sunrise",
+      "J.C.Staff",
+      "Madhouse",
+      "TMS Entertainment",
+      "Production I.G",
+      "Studio Deen",
+      "OLM",
+      "Studio Pierrot",
+      "A-1 Pictures",
+      "Shin-Ei Animation",
+      "Nippon Animation"
+    ],
+    "vif_max": 3.054,
+    "vif_min": 1.009,
+    "importancia_top": [
+      {
+        "variable": "Usuarios (log)",
+        "importancia": 1.00609,
+        "sd": 0.04301
+      },
+      {
+        "variable": "Año (centrado)",
+        "importancia": 0.19378,
+        "sd": 0.01012
+      },
+      {
+        "variable": "Duración (min)",
+        "importancia": 0.10749,
+        "sd": 0.00558
+      },
+      {
+        "variable": "Episodios (log)",
+        "importancia": 0.09678,
+        "sd": 0.00424
+      },
+      {
+        "variable": "formato",
+        "importancia": 0.08405,
+        "sd": 0.00261
+      },
+      {
+        "variable": "Tasa de puntuación",
+        "importancia": 0.06111,
+        "sd": 0.00277
+      },
+      {
+        "variable": "clasificacion",
+        "importancia": 0.02709,
+        "sd": 0.00259
+      },
+      {
+        "variable": "Género: Shounen",
+        "importancia": 0.00976,
+        "sd": 0.00089
+      }
+    ],
+    "coef_top": [
+      {
+        "variable": "Usuarios (log)",
+        "coeficiente": 0.45535,
+        "error_est": 0.00893,
+        "t": 50.97189,
+        "p": 0.0,
+        "ic95_inf": 0.43784,
+        "ic95_sup": 0.47286
+      },
+      {
+        "variable": "Episodios (log)",
+        "coeficiente": 0.30715,
+        "error_est": 0.00865,
+        "t": 35.49416,
+        "p": 0.0,
+        "ic95_inf": 0.29019,
+        "ic95_sup": 0.32411
+      },
+      {
+        "variable": "Duración (min)",
+        "coeficiente": 0.17992,
+        "error_est": 0.00712,
+        "t": 25.26737,
+        "p": 0.0,
+        "ic95_inf": 0.16597,
+        "ic95_sup": 0.19388
+      },
+      {
+        "variable": "Año (centrado)",
+        "coeficiente": 0.13656,
+        "error_est": 0.00562,
+        "t": 24.28057,
+        "p": 0.0,
+        "ic95_inf": 0.12553,
+        "ic95_sup": 0.14758
+      },
+      {
+        "variable": "Clasificación: R+ (violencia)",
+        "coeficiente": -0.33306,
+        "error_est": 0.02367,
+        "t": -14.07088,
+        "p": 0.0,
+        "ic95_inf": -0.37946,
+        "ic95_sup": -0.28666
+      },
+      {
+        "variable": "Género: Historical",
+        "coeficiente": 0.24482,
+        "error_est": 0.01986,
+        "t": 12.32643,
+        "p": 0.0,
+        "ic95_inf": 0.20589,
+        "ic95_sup": 0.28375
+      },
+      {
+        "variable": "Género: Shounen",
+        "coeficiente": 0.1976,
+        "error_est": 0.01628,
+        "t": 12.14078,
+        "p": 0.0,
+        "ic95_inf": 0.1657,
+        "ic95_sup": 0.2295
+      },
+      {
+        "variable": "Formato: Música",
+        "coeficiente": 0.46192,
+        "error_est": 0.04012,
+        "t": 11.51265,
+        "p": 0.0,
+        "ic95_inf": 0.38327,
+        "ic95_sup": 0.54057
+      },
+      {
+        "variable": "Tasa de puntuación",
+        "coeficiente": 0.06803,
+        "error_est": 0.00641,
+        "t": 10.62069,
+        "p": 0.0,
+        "ic95_inf": 0.05547,
+        "ic95_sup": 0.08059
+      },
+      {
+        "variable": "Estudio ausente",
+        "coeficiente": -0.08529,
+        "error_est": 0.00813,
+        "t": -10.4948,
+        "p": 0.0,
+        "ic95_inf": -0.10122,
+        "ic95_sup": -0.06936
+      },
+      {
+        "variable": "Episodios = 0",
+        "coeficiente": 0.07059,
+        "error_est": 0.00756,
+        "t": 9.33573,
+        "p": 0.0,
+        "ic95_inf": 0.05577,
+        "ic95_sup": 0.08541
+      },
+      {
+        "variable": "Estudio: Sunrise",
+        "coeficiente": 0.24279,
+        "error_est": 0.02774,
+        "t": 8.75148,
+        "p": 0.0,
+        "ic95_inf": 0.18841,
+        "ic95_sup": 0.29717
+      }
+    ]
+  },
+  "clasificacion": {
+    "mejor_modelo": "Random Forest",
+    "mejor_auc": 0.9220819732727312,
+    "mejor_f1": 0.7333595903899173,
+    "mejor_exactitud": 0.827251849961725,
+    "mejor_precision": 0.6385459533607681,
+    "mejor_sensibilidad": 0.8612395929694727,
+    "mejor_especificidad": 0.8143058491895702,
+    "tn": 2311,
+    "fp": 527,
+    "fn": 150,
+    "tp": 931,
+    "n_train": 15673,
+    "n_test": 3919,
+    "prevalencia_test": 27.583567236539935,
+    "prevalencia_train": 27.58246666241307,
+    "importancia_top": [
+      {
+        "variable": "Usuarios (log)",
+        "importancia": 0.17798,
+        "sd": 0.00929
+      },
+      {
+        "variable": "Duración (min)",
+        "importancia": 0.02265,
+        "sd": 0.00172
+      },
+      {
+        "variable": "Tasa de puntuación",
+        "importancia": 0.01897,
+        "sd": 0.00133
+      },
+      {
+        "variable": "Año (centrado)",
+        "importancia": 0.01399,
+        "sd": 0.00098
+      },
+      {
+        "variable": "formato",
+        "importancia": 0.01293,
+        "sd": 0.00054
+      },
+      {
+        "variable": "Episodios (log)",
+        "importancia": 0.01224,
+        "sd": 0.00063
+      },
+      {
+        "variable": "clasificacion",
+        "importancia": 0.00694,
+        "sd": 0.00084
+      },
+      {
+        "variable": "N.º de géneros",
+        "importancia": 0.00405,
+        "sd": 0.00065
+      }
+    ]
+  },
+  "clustering": {
+    "k_final": 4,
+    "silueta_k4": 0.30197875250092265,
+    "silueta_max": 0.3142200376459073,
+    "k_silueta_max": 3,
+    "inercia_k4": 46141.93881408956,
+    "var_pca": [
+      0.4039848937240329,
+      0.24759632900223996
+    ],
+    "perfiles": [
+      {
+        "cluster": 3,
+        "n": 1675,
+        "puntuacion": 7.136,
+        "mediana": 7.19,
+        "usuarios": 14100.0,
+        "episodios": 1.0,
+        "duracion": 92.0,
+        "anio": 2013.0,
+        "tasa_exito": 60.418,
+        "n_generos": 3.87,
+        "nombre": "Películas aclamadas"
+      },
+      {
+        "cluster": 0,
+        "n": 6831,
+        "puntuacion": 7.114,
+        "mediana": 7.12,
+        "usuarios": 43556.0,
+        "episodios": 12.0,
+        "duracion": 23.717,
+        "anio": 2016.0,
+        "tasa_exito": 57.517,
+        "n_generos": 3.885,
+        "nombre": "Series aclamadas"
+      },
+      {
+        "cluster": 2,
+        "n": 7888,
+        "puntuacion": 5.98,
+        "mediana": 6.01,
+        "usuarios": 1202.5,
+        "episodios": 1.0,
+        "duracion": 4.367,
+        "anio": 2017.0,
+        "tasa_exito": 3.993,
+        "n_generos": 2.082,
+        "nombre": "Cortos y música"
+      },
+      {
+        "cluster": 1,
+        "n": 3198,
+        "puntuacion": 5.948,
+        "mediana": 5.97,
+        "usuarios": 1926.0,
+        "episodios": 1.0,
+        "duracion": 27.45,
+        "anio": 1991.0,
+        "tasa_exito": 4.628,
+        "n_generos": 2.795,
+        "nombre": "Catálogo clásico"
+      }
+    ],
+    "generos_cluster": [
+      {
+        "cluster": 0,
+        "genero": "Love Status Quo",
+        "lift": 1.8499,
+        "n_genero": 37
+      },
+      {
+        "cluster": 0,
+        "genero": "High Stakes Game",
+        "lift": 1.827,
+        "n_genero": 49
+      },
+      {
+        "cluster": 0,
+        "genero": "Love Polygon",
+        "lift": 1.8164,
+        "n_genero": 90
+      },
+      {
+        "cluster": 0,
+        "genero": "Reincarnation",
+        "lift": 1.8101,
+        "n_genero": 130
+      },
+      {
+        "cluster": 0,
+        "genero": "Harem",
+        "lift": 1.7563,
+        "n_genero": 388
+      },
+      {
+        "cluster": 1,
+        "genero": "Delinquents",
+        "lift": 2.8517,
+        "n_genero": 31
+      },
+      {
+        "cluster": 1,
+        "genero": "Combat Sports",
+        "lift": 2.6687,
+        "n_genero": 38
+      },
+      {
+        "cluster": 1,
+        "genero": "Kids",
+        "lift": 2.545,
+        "n_genero": 648
+      },
+      {
+        "cluster": 1,
+        "genero": "Hentai",
+        "lift": 1.9311,
+        "n_genero": 484
+      },
+      {
+        "cluster": 1,
+        "genero": "Mecha",
+        "lift": 1.9305,
+        "n_genero": 321
+      },
+      {
+        "cluster": 2,
+        "genero": "Avant Garde",
+        "lift": 2.8263,
+        "n_genero": 287
+      },
+      {
+        "cluster": 2,
+        "genero": "Music",
+        "lift": 2.8115,
+        "n_genero": 2783
+      },
+      {
+        "cluster": 2,
+        "genero": "Idols (Male)",
+        "lift": 2.4289,
+        "n_genero": 110
+      },
+      {
+        "cluster": 2,
+        "genero": "Idols (Female)",
+        "lift": 2.1605,
+        "n_genero": 220
+      },
+      {
+        "cluster": 2,
+        "genero": "Educational",
+        "lift": 1.9281,
+        "n_genero": 32
+      },
+      {
+        "cluster": 3,
+        "genero": "Award Winning",
+        "lift": 4.3091,
+        "n_genero": 100
+      },
+      {
+        "cluster": 3,
+        "genero": "Detective",
+        "lift": 2.611,
+        "n_genero": 69
+      },
+      {
+        "cluster": 3,
+        "genero": "Military",
+        "lift": 2.1069,
+        "n_genero": 153
+      },
+      {
+        "cluster": 3,
+        "genero": "Time Travel",
+        "lift": 1.8129,
+        "n_genero": 31
+      },
+      {
+        "cluster": 3,
+        "genero": "Mystery",
+        "lift": 1.7898,
+        "n_genero": 188
+      }
+    ],
+    "tamanos": {
+      "2": 7888,
+      "0": 6831,
+      "1": 3198,
+      "3": 1675
+    }
+  },
+  "reglas_top": [
+    {
+      "antecedente": "Team Sports",
+      "consecuente": "Sports",
+      "support": 0.0142,
+      "confidence": 1.0,
+      "lift": 29.2769
+    },
+    {
+      "antecedente": "Sports",
+      "consecuente": "Team Sports",
+      "support": 0.0142,
+      "confidence": 0.4147,
+      "lift": 29.2769
+    },
+    {
+      "antecedente": "Psychological",
+      "consecuente": "Suspense",
+      "support": 0.0127,
+      "confidence": 0.6005,
+      "lift": 27.9611
+    },
+    {
+      "antecedente": "Suspense",
+      "consecuente": "Psychological",
+      "support": 0.0127,
+      "confidence": 0.5905,
+      "lift": 27.9611
+    },
+    {
+      "antecedente": "Detective",
+      "consecuente": "Mystery",
+      "support": 0.0122,
+      "confidence": 1.0,
+      "lift": 20.6734
+    },
+    {
+      "antecedente": "Harem",
+      "consecuente": "Ecchi",
+      "support": 0.0114,
+      "confidence": 0.4568,
+      "lift": 11.0426
+    },
+    {
+      "antecedente": "Mythology",
+      "consecuente": "Supernatural",
+      "support": 0.0172,
+      "confidence": 0.672,
+      "lift": 9.5165
+    },
+    {
+      "antecedente": "Martial Arts",
+      "consecuente": "Historical",
+      "support": 0.0165,
+      "confidence": 0.4985,
+      "lift": 7.6457
+    }
+  ],
+  "n_modelables": 19592,
+  "umbral_exito": 7.0,
+  "prevalencia_global": 27.58268681094324,
+  "features": {
+    "top_genres": [
+      "Comedy",
+      "Action",
+      "Fantasy",
+      "Music",
+      "Adventure",
+      "Sci-Fi",
+      "Drama",
+      "Shounen",
+      "School",
+      "Romance",
+      "Kids",
+      "Hentai",
+      "Supernatural",
+      "Historical",
+      "Seinen"
+    ],
+    "top_studios": [
+      "Toei Animation",
+      "Sunrise",
+      "J.C.Staff",
+      "Madhouse",
+      "TMS Entertainment",
+      "Production I.G",
+      "Studio Deen",
+      "OLM",
+      "Studio Pierrot",
+      "A-1 Pictures",
+      "Shin-Ei Animation",
+      "Nippon Animation"
+    ],
+    "num_cols": [
+      "log_usuarios",
+      "tasa_puntuacion",
+      "log_episodios",
+      "duracion_min",
+      "anio_c",
+      "n_generos",
+      "n_estudios",
+      "duracion_desconocida",
+      "episodios_cero",
+      "estudio_ausente",
+      "genero_ausente"
+    ],
+    "cat_cols": [
+      "formato",
+      "clasificacion",
+      "estado"
+    ],
+    "bin_cols": [
+      "gen_Comedy",
+      "gen_Action",
+      "gen_Fantasy",
+      "gen_Music",
+      "gen_Adventure",
+      "gen_Sci_Fi",
+      "gen_Drama",
+      "gen_Shounen",
+      "gen_School",
+      "gen_Romance",
+      "gen_Kids",
+      "gen_Hentai",
+      "gen_Supernatural",
+      "gen_Historical",
+      "gen_Seinen",
+      "est_Toei_Animation",
+      "est_Sunrise",
+      "est_J_C_Staff",
+      "est_Madhouse",
+      "est_TMS_Entertainment",
+      "est_Production_I_G",
+      "est_Studio_Deen",
+      "est_OLM",
+      "est_Studio_Pierrot",
+      "est_A_1_Pictures",
+      "est_Shin_Ei_Animation",
+      "est_Nippon_Animation"
+    ],
+    "feature_count": 41
+  }
+}

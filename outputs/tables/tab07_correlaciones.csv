@@ -1,0 +1,9 @@
+﻿par,variable_1,variable_2,n,pearson_r,pearson_p,spearman_rho,spearman_p,covarianza,ic95_r_inf,ic95_r_sup
+Puntuación vs. usuarios en listas,mean,num_list_users,19592,0.38104,0.0,0.66971,0.0,69354.66299,0.36901,0.39295
+Puntuación vs. usuarios que puntúan,mean,num_scoring_users,19592,0.34326,0.0,0.65988,0.0,37206.25144,0.33085,0.35555
+Puntuación vs. episodios,mean,num_episodes,19592,0.08519,0.0,0.3063,0.0,3.41144,0.07127,0.09907
+Puntuación vs. duración por episodio,mean,duracion_min,19541,0.3132,0.0,0.37386,0.0,6.75257,0.3005,0.32579
+Puntuación vs. año de estreno,mean,anio,19592,0.18289,0.0,0.1612,0.0,2.11907,0.16932,0.19639
+Puntuación vs. n.º de géneros,mean,n_generos,19592,0.42954,0.0,0.44441,0.0,0.61979,0.41805,0.44089
+Puntuación vs. n.º de estudios,mean,n_estudios,19592,0.31219,0.0,0.36873,0.0,0.14994,0.29949,0.32477
+Usuarios vs. usuarios que puntúan,num_list_users,num_scoring_users,25792,0.98954,0.0,0.96727,0.0,20521775862.26893,0.98928,0.98979

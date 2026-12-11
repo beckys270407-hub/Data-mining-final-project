@@ -1,0 +1,19 @@
+﻿variable_original,tipo,descripcion
+id,Entero,Identificador único de la producción.
+title,Texto,Título principal del anime.
+titleJa,Texto,Título en japonés.
+titleEn,Texto,Título en inglés.
+image,Texto (URL),Enlace a la imagen de portada; no se usa en el análisis.
+mean,Decimal,Puntuación promedio otorgada por los usuarios (1–10).
+rank,Entero,Posición en el ranking de MyAnimeList.
+num_list_users,Entero,Usuarios que añadieron el título a sus listas.
+num_scoring_users,Entero,Usuarios que puntuaron el título.
+num_episodes,Entero,Número de episodios (0 si no se informa).
+start_date,Fecha,Fecha de inicio de emisión o estreno.
+end_date,Fecha,Fecha de finalización de emisión.
+media_type,Categórico,"Formato: TV, película, OVA, ONA, especial, música, etc."
+status,Categórico,"Estado de emisión: finalizado, en emisión, por emitir."
+rating,Categórico,"Clasificación de contenido: G, PG, PG-13, R, R+, RX."
+average_episode_duration,Entero,"Duración media por episodio, en segundos."
+genres,Categórico múltiple,"Géneros asociados, separados por comas."
+studios,Categórico múltiple,"Estudios de animación, separados por comas."

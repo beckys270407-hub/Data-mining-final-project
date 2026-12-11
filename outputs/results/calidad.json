@@ -1,0 +1,124 @@
+{
+  "fuente": "https://raw.githubusercontent.com/meesvandongen/anime-dataset/main/data/anime-standalone.csv",
+  "repositorio": "https://github.com/meesvandongen/anime-dataset",
+  "fecha_descarga": "2026-12-02 01:57",
+  "sha256": "a32926ee13152d31fddc794897ad4acbbc73dcce828b03171b16f10506d587a7",
+  "bytes": 6205037,
+  "filas": 25792,
+  "columnas": 18,
+  "duplicados_id": 0,
+  "duplicados_titulo": 6,
+  "puntuacion_valida": 19592,
+  "cobertura_puntuacion": 75.96153846153845,
+  "estudios_informados": 17682,
+  "cobertura_estudios": 68.55614143920596,
+  "generos_informados": 25717,
+  "cobertura_generos": 99.70921215880894,
+  "rating_ausente": 260,
+  "end_date_ausente": 624,
+  "fechas_inicio_invalidas": 0,
+  "fechas_futuras": 109,
+  "duraciones_desconocidas": 392,
+  "episodios_cero": 378,
+  "duracion_negativa": 0,
+  "anio_min": 1917,
+  "anio_max": 2027,
+  "puntuacion_min": 1.89,
+  "puntuacion_max": 9.24,
+  "puntuacion_media": 6.46933952633728,
+  "puntuacion_mediana": 6.44,
+  "exitosos": 5404,
+  "tasa_exito": 27.58268681094324,
+  "faltantes": [
+    {
+      "variable": "titleEn",
+      "ausentes": 13212,
+      "porcentaje": 51.23
+    },
+    {
+      "variable": "studios",
+      "ausentes": 8110,
+      "porcentaje": 31.44
+    },
+    {
+      "variable": "rank",
+      "ausentes": 7142,
+      "porcentaje": 27.69
+    },
+    {
+      "variable": "mean",
+      "ausentes": 6200,
+      "porcentaje": 24.04
+    },
+    {
+      "variable": "end_date",
+      "ausentes": 624,
+      "porcentaje": 2.42
+    },
+    {
+      "variable": "rating",
+      "ausentes": 260,
+      "porcentaje": 1.01
+    },
+    {
+      "variable": "image",
+      "ausentes": 103,
+      "porcentaje": 0.4
+    },
+    {
+      "variable": "titleJa",
+      "ausentes": 99,
+      "porcentaje": 0.38
+    },
+    {
+      "variable": "genres",
+      "ausentes": 75,
+      "porcentaje": 0.29
+    },
+    {
+      "variable": "id",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "title",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "num_episodes",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "num_list_users",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "num_scoring_users",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "status",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "media_type",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "start_date",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    },
+    {
+      "variable": "average_episode_duration",
+      "ausentes": 0,
+      "porcentaje": 0.0
+    }
+  ]
+}

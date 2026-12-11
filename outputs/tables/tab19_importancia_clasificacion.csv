@@ -1,0 +1,19 @@
+﻿variable,importancia,sd
+Usuarios (log),0.17798,0.00929
+Duración (min),0.02265,0.00172
+Tasa de puntuación,0.01897,0.00133
+Año (centrado),0.01399,0.00098
+formato,0.01293,0.00054
+Episodios (log),0.01224,0.00063
+clasificacion,0.00694,0.00084
+N.º de géneros,0.00405,0.00065
+Género: Shounen,0.00296,0.00045
+N.º de estudios,0.0029,0.00087
+Estudio ausente,0.00267,0.00086
+Género: Fantasy,0.00224,0.00043
+Género: Action,0.00196,0.00028
+Género: Historical,0.00166,0.00012
+Género: Music,0.00111,0.00029
+Género: Sci Fi,0.00075,0.00019
+Género: Comedy,0.00074,0.00015
+Género: Drama,0.00072,0.00024

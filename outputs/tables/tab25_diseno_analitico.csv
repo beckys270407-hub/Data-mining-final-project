@@ -1,0 +1,12 @@
+﻿etapa,tecnica,proposito
+Descriptivo,"Media, mediana, desviación, CV, cuartiles, sesgo, curtosis",Caracterizar la puntuación y las variables numéricas
+Descriptivo,"Tablas de frecuencia, gráficos de barras, cajas, tortas","Comparar formatos, clasificaciones, géneros y estudios"
+Descriptivo,Word cloud y evolución anual,Visualizar la composición del catálogo y su evolución
+Diagnóstico,"D'Agostino, Shapiro-Wilk, Levene",Verificar supuestos de normalidad y homocedasticidad
+Diagnóstico,"Mann-Whitney, Kruskal-Wallis, ANOVA",Contrastar diferencias entre grupos
+Diagnóstico,Chi-cuadrado y V de Cramér,Evaluar asociación entre variables categóricas
+Diagnóstico,"Spearman, Pearson, d de Cohen, ε²",Cuantificar magnitud y dirección de las asociaciones
+Predictivo,"Regresión lineal, Ridge, Random Forest, Gradient Boosting",Predecir la puntuación (variable continua)
+Predictivo,"Regresión logística, Naive Bayes, árbol, Random Forest","Clasificar títulos exitosos (nota ≥ 7,0)"
+Predictivo,"K-means, codo, silueta, PCA",Descubrir perfiles de títulos
+Predictivo,Apriori y reglas de asociación,Identificar combinaciones frecuentes de géneros

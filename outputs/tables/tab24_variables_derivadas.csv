@@ -1,0 +1,13 @@
+﻿variable,definicion
+anio,Año de estreno extraído de start_date.
+decada,"Década de estreno (1970, 1980, …, 2020)."
+duracion_min,Duración por episodio en minutos.
+log_usuarios,log(1 + num_list_users).
+log_episodios,log(1 + num_episodes).
+tasa_puntuacion,num_scoring_users / num_list_users.
+n_generos,Cantidad de géneros del título.
+n_estudios,Cantidad de estudios del título.
+exitoso,"1 si mean ≥ 7,0; 0 en caso contrario."
+duracion_desconocida,1 si la duración no está informada.
+episodios_cero,1 si num_episodes = 0.
+estudio_ausente,1 si el título no tiene estudio informado.

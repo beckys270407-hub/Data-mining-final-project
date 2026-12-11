@@ -1,0 +1,13 @@
+﻿prueba,hipotesis,estadistico,gl,p,efecto,efecto_valor,n,decision,nota
+Normalidad D'Agostino K²,La puntuación sigue una distribución normal,7.850855,2,0.019734,—,,19592,Se rechaza H₀,Muestra completa
+Normalidad Shapiro-Wilk,La puntuación sigue una distribución normal,0.99766,,1e-06,—,,5000,Se rechaza H₀,Submuestra aleatoria de 5.000 casos
+Levene,Varianzas iguales entre formatos,65.036177,8,0.0,—,,19591,Se rechaza H₀,Homocedasticidad
+Kruskal-Wallis,La puntuación es igual en todos los formatos,3004.879388,8,0.0,ε²,0.153043,19591,Se rechaza H₀,9 formatos con n ≥ 30
+ANOVA de una vía,Medias iguales entre formatos (paramétrica),410.681739,"8, 19582",0.0,η²,0.143674,19591,Se rechaza H₀,Complemento paramétrico; se reporta por transparencia
+U de Mann-Whitney,TV y películas tienen la misma distribución de puntuación,7741389.0,,0.0,r,0.13608,7968,Se rechaza H₀,"TV (n=5482, Md=6.89) vs Película (n=2486, Md=6.67)"
+Chi-cuadrado de independencia,Formato y clasificación de contenido son independientes,10748.1124,40,0.0,V de Cramér,0.331782,19528,Se rechaza H₀,0.0% de celdas con frecuencia esperada < 5
+Chi-cuadrado de independencia,Formato y alta valoración (mean ≥ 7) son independientes,1933.438016,8,0.0,V de Cramér,0.31415,19591,Se rechaza H₀,0.0% de celdas con esperado < 5
+Chi-cuadrado de independencia,Clasificación de contenido y alta valoración son independientes,1782.863339,5,0.0,V de Cramér,0.302155,19528,Se rechaza H₀,0.0% de celdas con esperado < 5
+Kruskal-Wallis,La puntuación es igual entre clasificaciones,3269.607341,5,0.0,ε²,0.167227,19528,Se rechaza H₀,6 categorías de clasificación
+Kruskal-Wallis,La puntuación es igual entre los principales estudios,130.940496,11,0.0,ε²,0.026802,4487,Se rechaza H₀,12 estudios con más títulos puntuados
+Kruskal-Wallis,La puntuación es igual entre décadas,541.66282,6,0.0,ε²,0.027491,19492,Se rechaza H₀,7 décadas con n ≥ 50

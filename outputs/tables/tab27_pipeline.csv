@@ -1,0 +1,5 @@
+﻿script,proposito,salidas
+src/01_preprocess.py,"Descarga, auditoría, limpieza y tablas expandidas","anime_clean.csv, anime_generos.csv, anime_estudios.csv, calidad.json"
+src/02_descriptive.py,"Estadísticas, frecuencias y figuras descriptivas","fig01–fig12, tab01–tab06, descriptivo.json"
+src/03_diagnostic.py,"Contrastes, correlaciones y segmentación","fig13–fig19, tab07–tab13, diagnostico.json"
+src/04_predictive.py,"Regresión, clasificación, clustering y reglas","fig20–fig28, tab14–tab22, predictivo.json"

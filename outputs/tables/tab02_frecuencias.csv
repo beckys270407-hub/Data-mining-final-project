@@ -1,0 +1,21 @@
+﻿variable,categoria,n,porcentaje
+Formato,TV,6661,25.83
+Formato,Música,4449,17.25
+Formato,ONA,4014,15.56
+Formato,OVA,3837,14.88
+Formato,Película,3547,13.75
+Formato,Especial,1641,6.36
+Formato,Especial TV,802,3.11
+Formato,Anuncio,483,1.87
+Formato,Promocional,356,1.38
+Formato,Desconocido,2,0.01
+Estado,Finalizado,25286,98.04
+Estado,En emisión,372,1.44
+Estado,Por emitir,134,0.52
+Clasificación,PG-13 (adolescentes),11188,43.38
+Clasificación,G (todas las edades),7572,29.36
+Clasificación,PG (infantil),2359,9.15
+Clasificación,RX (adulto),1643,6.37
+Clasificación,R (17+),1625,6.3
+Clasificación,R+ (violencia),1145,4.44
+Clasificación,No disponible,260,1.01

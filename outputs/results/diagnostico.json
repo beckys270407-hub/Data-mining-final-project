@@ -1,0 +1,671 @@
+{
+  "normalidad_dagostino": {
+    "estadistico": 7.850854946660851,
+    "p": 0.01973369943801198
+  },
+  "normalidad_shapiro": {
+    "estadistico": 0.9976601071788063,
+    "p": 6.299970972543889e-07
+  },
+  "levene": {
+    "estadistico": 65.0361774701181,
+    "p": 8.5911540540814075e-106
+  },
+  "kw_formato": {
+    "H": 3004.8793883454355,
+    "p": 0.0,
+    "epsilon2": 0.15304255889824508,
+    "n": 19591,
+    "k": 9
+  },
+  "anova_formato": {
+    "F": 410.6817390330568,
+    "p": 0.0,
+    "eta2": 0.1436737961676782
+  },
+  "mw_tv_pelicula": {
+    "n1": 5482,
+    "n2": 2486,
+    "mediana1": 6.89,
+    "mediana2": 6.67,
+    "U": 7741389.0,
+    "p": 1.8985440435478797e-22,
+    "r_rank_biserial": 0.136079520689814,
+    "diferencia_medianas": 0.21999999999999975
+  },
+  "chi_formato_rating": {
+    "chi2": 10748.112400101458,
+    "p": 0.0,
+    "gl": 40,
+    "cramers_v": 0.33178153673865307
+  },
+  "chi_exito_formato": {
+    "chi2": 1933.438016449949,
+    "p": 0.0,
+    "gl": 8,
+    "cramers_v": 0.3141498267492277
+  },
+  "chi_exito_rating": {
+    "chi2": 1782.8633392726058,
+    "p": 0.0,
+    "gl": 5,
+    "cramers_v": 0.30215524970424185
+  },
+  "kw_rating": {
+    "H": 3269.607341125519,
+    "p": 0.0,
+    "epsilon2": 0.1672270946176375
+  },
+  "kw_estudios": {
+    "H": 130.94049613698795,
+    "p": 1.123031316466945e-22,
+    "epsilon2": 0.026802345505472166,
+    "n": 4487,
+    "k": 12
+  },
+  "kw_decadas": {
+    "H": 541.6628195552507,
+    "p": 8.850918956513559e-114,
+    "epsilon2": 0.027491035132422414,
+    "n": 19492,
+    "k": 7
+  },
+  "generos_significativos": [
+    {
+      "genero": "Shounen",
+      "n_con_genero": 2199,
+      "n_sin_genero": 17393,
+      "media_con": 7.08717,
+      "media_sin": 6.39123,
+      "mediana_con": 7.14,
+      "mediana_sin": 6.36,
+      "U": 28039110.5,
+      "p": 0.0,
+      "r_rank_biserial": 0.4662,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Drama",
+      "n_con_genero": 2453,
+      "n_sin_genero": 17139,
+      "media_con": 6.92585,
+      "media_sin": 6.404,
+      "mediana_con": 6.91,
+      "mediana_sin": 6.38,
+      "U": 28122070.5,
+      "p": 0.0,
+      "r_rank_biserial": 0.33781,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Romance",
+      "n_con_genero": 2086,
+      "n_sin_genero": 17506,
+      "media_con": 6.87657,
+      "media_sin": 6.42081,
+      "mediana_con": 6.89,
+      "mediana_sin": 6.39,
+      "U": 24202576.5,
+      "p": 0.0,
+      "r_rank_biserial": 0.32553,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "School",
+      "n_con_genero": 2116,
+      "n_sin_genero": 17476,
+      "media_con": 6.88458,
+      "media_sin": 6.41906,
+      "mediana_con": 6.905,
+      "mediana_sin": 6.39,
+      "U": 24491255.0,
+      "p": 0.0,
+      "r_rank_biserial": 0.3246,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Seinen",
+      "n_con_genero": 1136,
+      "n_sin_genero": 18456,
+      "media_con": 6.89997,
+      "media_sin": 6.44283,
+      "mediana_con": 6.94,
+      "mediana_sin": 6.42,
+      "U": 13691833.5,
+      "p": 0.0,
+      "r_rank_biserial": 0.3061,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Action",
+      "n_con_genero": 4178,
+      "n_sin_genero": 15414,
+      "media_con": 6.78751,
+      "media_sin": 6.3831,
+      "mediana_con": 6.8,
+      "mediana_sin": 6.35,
+      "U": 41417623.0,
+      "p": 0.0,
+      "r_rank_biserial": 0.28627,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Historical",
+      "n_con_genero": 1275,
+      "n_sin_genero": 18317,
+      "media_con": 6.86283,
+      "media_sin": 6.44195,
+      "mediana_con": 6.88,
+      "mediana_sin": 6.42,
+      "U": 14925161.5,
+      "p": 0.0,
+      "r_rank_biserial": 0.27816,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Adventure",
+      "n_con_genero": 3234,
+      "n_sin_genero": 16358,
+      "media_con": 6.77082,
+      "media_sin": 6.40974,
+      "mediana_con": 6.76,
+      "mediana_sin": 6.37,
+      "U": 33195790.5,
+      "p": 0.0,
+      "r_rank_biserial": 0.255,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Supernatural",
+      "n_con_genero": 1381,
+      "n_sin_genero": 18211,
+      "media_con": 6.785,
+      "media_sin": 6.4454,
+      "mediana_con": 6.81,
+      "mediana_sin": 6.42,
+      "U": 15420146.0,
+      "p": 0.0,
+      "r_rank_biserial": 0.22628,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Fantasy",
+      "n_con_genero": 4063,
+      "n_sin_genero": 15529,
+      "media_con": 6.66463,
+      "media_sin": 6.41824,
+      "mediana_con": 6.64,
+      "mediana_sin": 6.39,
+      "U": 36990445.0,
+      "p": 0.0,
+      "r_rank_biserial": 0.17254,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Sci-Fi",
+      "n_con_genero": 2819,
+      "n_sin_genero": 16773,
+      "media_con": 6.60866,
+      "media_sin": 6.44592,
+      "mediana_con": 6.61,
+      "mediana_sin": 6.41,
+      "U": 26585018.0,
+      "p": 0.0,
+      "r_rank_biserial": 0.1245,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Comedy",
+      "n_con_genero": 5862,
+      "n_sin_genero": 13730,
+      "media_con": 6.52907,
+      "media_sin": 6.44384,
+      "mediana_con": 6.56,
+      "mediana_sin": 6.39,
+      "U": 43149179.0,
+      "p": 0.0,
+      "r_rank_biserial": 0.07223,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Hentai",
+      "n_con_genero": 1637,
+      "n_sin_genero": 17955,
+      "media_con": 6.17447,
+      "media_sin": 6.49622,
+      "mediana_con": 6.22,
+      "mediana_sin": 6.47,
+      "U": 11564856.0,
+      "p": 0.0,
+      "r_rank_biserial": -0.21307,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Music",
+      "n_con_genero": 3519,
+      "n_sin_genero": 16073,
+      "media_con": 6.09177,
+      "media_sin": 6.552,
+      "mediana_con": 6.07,
+      "mediana_sin": 6.55,
+      "U": 18949706.5,
+      "p": 0.0,
+      "r_rank_biserial": -0.32994,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    },
+    {
+      "genero": "Kids",
+      "n_con_genero": 1663,
+      "n_sin_genero": 17929,
+      "media_con": 5.97376,
+      "media_sin": 6.51531,
+      "mediana_con": 5.86,
+      "mediana_sin": 6.5,
+      "U": 8978392.5,
+      "p": 0.0,
+      "r_rank_biserial": -0.39775,
+      "q_fdr": 0.0,
+      "significativo_fdr": true
+    }
+  ],
+  "generos_n": 15,
+  "correlaciones": [
+    {
+      "par": "Puntuación vs. usuarios en listas",
+      "variable_1": "mean",
+      "variable_2": "num_list_users",
+      "n": 19592,
+      "pearson_r": 0.38104,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.66971,
+      "spearman_p": 0.0,
+      "covarianza": 69354.66299,
+      "ic95_r_inf": 0.36901,
+      "ic95_r_sup": 0.39295
+    },
+    {
+      "par": "Puntuación vs. usuarios que puntúan",
+      "variable_1": "mean",
+      "variable_2": "num_scoring_users",
+      "n": 19592,
+      "pearson_r": 0.34326,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.65988,
+      "spearman_p": 0.0,
+      "covarianza": 37206.25144,
+      "ic95_r_inf": 0.33085,
+      "ic95_r_sup": 0.35555
+    },
+    {
+      "par": "Puntuación vs. episodios",
+      "variable_1": "mean",
+      "variable_2": "num_episodes",
+      "n": 19592,
+      "pearson_r": 0.08519,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.3063,
+      "spearman_p": 0.0,
+      "covarianza": 3.41144,
+      "ic95_r_inf": 0.07127,
+      "ic95_r_sup": 0.09907
+    },
+    {
+      "par": "Puntuación vs. duración por episodio",
+      "variable_1": "mean",
+      "variable_2": "duracion_min",
+      "n": 19541,
+      "pearson_r": 0.3132,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.37386,
+      "spearman_p": 0.0,
+      "covarianza": 6.75257,
+      "ic95_r_inf": 0.3005,
+      "ic95_r_sup": 0.32579
+    },
+    {
+      "par": "Puntuación vs. año de estreno",
+      "variable_1": "mean",
+      "variable_2": "anio",
+      "n": 19592,
+      "pearson_r": 0.18289,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.1612,
+      "spearman_p": 0.0,
+      "covarianza": 2.11907,
+      "ic95_r_inf": 0.16932,
+      "ic95_r_sup": 0.19639
+    },
+    {
+      "par": "Puntuación vs. n.º de géneros",
+      "variable_1": "mean",
+      "variable_2": "n_generos",
+      "n": 19592,
+      "pearson_r": 0.42954,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.44441,
+      "spearman_p": 0.0,
+      "covarianza": 0.61979,
+      "ic95_r_inf": 0.41805,
+      "ic95_r_sup": 0.44089
+    },
+    {
+      "par": "Puntuación vs. n.º de estudios",
+      "variable_1": "mean",
+      "variable_2": "n_estudios",
+      "n": 19592,
+      "pearson_r": 0.31219,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.36873,
+      "spearman_p": 0.0,
+      "covarianza": 0.14994,
+      "ic95_r_inf": 0.29949,
+      "ic95_r_sup": 0.32477
+    },
+    {
+      "par": "Usuarios vs. usuarios que puntúan",
+      "variable_1": "num_list_users",
+      "variable_2": "num_scoring_users",
+      "n": 25792,
+      "pearson_r": 0.98954,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.96727,
+      "spearman_p": 0.0,
+      "covarianza": 20521775862.26893,
+      "ic95_r_inf": 0.98928,
+      "ic95_r_sup": 0.98979
+    }
+  ],
+  "perfil_exito": [
+    {
+      "variable": "Usuarios (log)",
+      "media_exitosos": 10.73266,
+      "media_no_exitosos": 7.97382,
+      "desv_exitosos": 1.77449,
+      "desv_no_exitosos": 1.69447,
+      "d_cohen": 1.60686,
+      "U": 66237185.5,
+      "p": 0.0,
+      "n_exitosos": 5404,
+      "n_no_exitosos": 14187
+    },
+    {
+      "variable": "Episodios (log)",
+      "media_exitosos": 2.05583,
+      "media_no_exitosos": 1.4707,
+      "desv_exitosos": 1.20831,
+      "desv_no_exitosos": 1.05882,
+      "d_cohen": 0.53093,
+      "U": 48705246.5,
+      "p": 0.0,
+      "n_exitosos": 5404,
+      "n_no_exitosos": 14187
+    },
+    {
+      "variable": "Duración por episodio",
+      "media_exitosos": 34.64392,
+      "media_no_exitosos": 19.645,
+      "desv_exitosos": 29.81781,
+      "desv_no_exitosos": 21.70825,
+      "d_cohen": 0.61926,
+      "U": 52277053.0,
+      "p": 0.0,
+      "n_exitosos": 5397,
+      "n_no_exitosos": 14143
+    },
+    {
+      "variable": "Año de estreno",
+      "media_exitosos": 2012.75204,
+      "media_no_exitosos": 2009.49856,
+      "desv_exitosos": 10.86404,
+      "desv_no_exitosos": 14.29236,
+      "d_cohen": 0.24217,
+      "U": 42860412.5,
+      "p": 0.0,
+      "n_exitosos": 5404,
+      "n_no_exitosos": 14187
+    },
+    {
+      "variable": "N.º de géneros",
+      "media_exitosos": 3.97465,
+      "media_no_exitosos": 2.60076,
+      "desv_exitosos": 1.68485,
+      "desv_no_exitosos": 1.51966,
+      "d_cohen": 0.87678,
+      "U": 56147064.0,
+      "p": 0.0,
+      "n_exitosos": 5404,
+      "n_no_exitosos": 14187
+    },
+    {
+      "variable": "N.º de estudios",
+      "media_exitosos": 1.06033,
+      "media_no_exitosos": 0.80094,
+      "desv_exitosos": 0.42509,
+      "desv_no_exitosos": 0.58819,
+      "d_cohen": 0.47326,
+      "U": 47485863.0,
+      "p": 0.0,
+      "n_exitosos": 5404,
+      "n_no_exitosos": 14187
+    },
+    {
+      "variable": "Tasa de puntuación",
+      "media_exitosos": 0.42782,
+      "media_no_exitosos": 0.36933,
+      "desv_exitosos": 0.11441,
+      "desv_no_exitosos": 0.11218,
+      "d_cohen": 0.51853,
+      "U": 49307375.0,
+      "p": 0.0,
+      "n_exitosos": 5404,
+      "n_no_exitosos": 14187
+    }
+  ],
+  "tasas": [
+    {
+      "variable": "Clasificación",
+      "categoria": "R (17+)",
+      "n": 1528,
+      "exitosos": 790,
+      "tasa_%": 51.7
+    },
+    {
+      "variable": "Clasificación",
+      "categoria": "PG-13 (adolescentes)",
+      "n": 9406,
+      "exitosos": 3449,
+      "tasa_%": 36.67
+    },
+    {
+      "variable": "Clasificación",
+      "categoria": "R+ (violencia)",
+      "n": 1108,
+      "exitosos": 253,
+      "tasa_%": 22.83
+    },
+    {
+      "variable": "Clasificación",
+      "categoria": "PG (infantil)",
+      "n": 1139,
+      "exitosos": 228,
+      "tasa_%": 20.02
+    },
+    {
+      "variable": "Clasificación",
+      "categoria": "RX (adulto)",
+      "n": 1630,
+      "exitosos": 200,
+      "tasa_%": 12.27
+    },
+    {
+      "variable": "Clasificación",
+      "categoria": "G (todas las edades)",
+      "n": 4717,
+      "exitosos": 480,
+      "tasa_%": 10.18
+    },
+    {
+      "variable": "Clasificación",
+      "categoria": "No disponible",
+      "n": 63,
+      "exitosos": 4,
+      "tasa_%": 6.35
+    },
+    {
+      "variable": "Formato",
+      "categoria": "TV",
+      "n": 5482,
+      "exitosos": 2473,
+      "tasa_%": 45.11
+    },
+    {
+      "variable": "Formato",
+      "categoria": "Película",
+      "n": 2486,
+      "exitosos": 963,
+      "tasa_%": 38.74
+    },
+    {
+      "variable": "Formato",
+      "categoria": "Especial TV",
+      "n": 624,
+      "exitosos": 145,
+      "tasa_%": 23.24
+    },
+    {
+      "variable": "Formato",
+      "categoria": "ONA",
+      "n": 2707,
+      "exitosos": 616,
+      "tasa_%": 22.76
+    },
+    {
+      "variable": "Formato",
+      "categoria": "Especial",
+      "n": 1451,
+      "exitosos": 320,
+      "tasa_%": 22.05
+    },
+    {
+      "variable": "Formato",
+      "categoria": "OVA",
+      "n": 3555,
+      "exitosos": 678,
+      "tasa_%": 19.07
+    },
+    {
+      "variable": "Formato",
+      "categoria": "Promocional",
+      "n": 242,
+      "exitosos": 27,
+      "tasa_%": 11.16
+    },
+    {
+      "variable": "Formato",
+      "categoria": "Música",
+      "n": 2662,
+      "exitosos": 173,
+      "tasa_%": 6.5
+    },
+    {
+      "variable": "Formato",
+      "categoria": "Anuncio",
+      "n": 382,
+      "exitosos": 9,
+      "tasa_%": 2.36
+    }
+  ],
+  "formatos_validos": [
+    "TV",
+    "Música",
+    "ONA",
+    "OVA",
+    "Película",
+    "Especial",
+    "Especial TV",
+    "Anuncio",
+    "Promocional"
+  ],
+  "rating_residuales": {
+    "G (todas las edades)": {
+      "Anuncio": 21.104608450336443,
+      "Especial": -6.158099517423721,
+      "Especial TV": -3.07299951348287,
+      "Música": 35.531456304166,
+      "ONA": 1.1384078906272113,
+      "OVA": -20.474627396597256,
+      "Película": 5.564075685966763,
+      "Promocional": 2.556339440464928,
+      "TV": -14.773556993469715
+    },
+    "PG (infantil)": {
+      "Anuncio": -3.4491261864804903,
+      "Especial": -0.27983104162207295,
+      "Especial TV": 2.9180485542343524,
+      "Música": -8.768891421535908,
+      "ONA": -3.2379822364128006,
+      "OVA": -10.13460779549731,
+      "Película": 15.673580074295893,
+      "Promocional": -1.0952939555261703,
+      "TV": 6.3331307735296924
+    },
+    "PG-13 (adolescentes)": {
+      "Anuncio": -7.593097630113824,
+      "Especial": 7.930436402735477,
+      "Especial TV": 2.6210080318539006,
+      "Música": -7.545799803192043,
+      "ONA": 7.650610414409996,
+      "OVA": -16.87059658701055,
+      "Película": -4.981535776575118,
+      "Promocional": 2.44862733709913,
+      "TV": 13.355549467342826
+    },
+    "R (17+)": {
+      "Anuncio": -5.467193880846561,
+      "Especial": -2.765543894593311,
+      "Especial TV": 5.749381993784431,
+      "Música": -12.007233473689476,
+      "ONA": -0.8595587105603172,
+      "OVA": -2.4804685374949504,
+      "Película": 3.3740400639630264,
+      "Promocional": -2.2832696843631006,
+      "TV": 10.133573719241664
+    },
+    "R+ (violencia)": {
+      "Anuncio": -4.655568043302266,
+      "Especial": 3.3877769447748154,
+      "Especial TV": -2.252883680383071,
+      "Música": -10.255599604398524,
+      "ONA": -8.992638884008121,
+      "OVA": 18.68192860738151,
+      "Película": 0.3353228206072926,
+      "Promocional": -3.1657799778660416,
+      "TV": -0.8753976198831821
+    },
+    "RX (adulto)": {
+      "Anuncio": -5.6467245148692236,
+      "Especial": -8.456299469078916,
+      "Especial TV": -7.217008450813046,
+      "Música": -14.906268666406772,
+      "ONA": -9.361736351172516,
+      "OVA": 70.82729508103377,
+      "Película": -14.143810503254224,
+      "Promocional": -4.494409108245694,
+      "TV": -21.33450976332614
+    }
+  }
+}
